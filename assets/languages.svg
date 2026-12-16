@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="194" viewBox="0 0 420 194" role="img" aria-labelledby="title description">
+<title id="title">Most Used Languages</title><desc id="description">Python 95.6%, PowerShell 3.0%, CSS 1.0%, Dockerfile 0.4%</desc>
+<rect width="420" height="194" rx="16" fill="#45354F"/>
+<g font-family="'Segoe UI', Arial, sans-serif" fill="#FFF5F8">
+<text x="24" y="34" font-size="19" font-weight="700">Most Used Languages</text>
+<rect x="24" y="55" width="372" height="10" fill="#FFF5F8" rx="5"/>
+<clipPath id="bar"><rect x="24" y="55" width="372" height="10" rx="5"/></clipPath>
+<rect x="24.00" y="55" width="355.68" height="10" fill="#F5D5E0" clip-path="url(#bar)"/>
+<circle cx="28" cy="89" r="4" fill="#F5D5E0"/><text x="42" y="93" font-size="14">Python</text><text x="395" y="93" text-anchor="end" font-size="14" fill="#DDD1F4">95.6%</text>
+<rect x="379.68" y="55" width="11.21" height="10" fill="#DDD1F4" clip-path="url(#bar)"/>
+<circle cx="28" cy="115" r="4" fill="#DDD1F4"/><text x="42" y="119" font-size="14">PowerShell</text><text x="395" y="119" text-anchor="end" font-size="14" fill="#DDD1F4">3.0%</text>
+<rect x="390.89" y="55" width="3.54" height="10" fill="#A88BC4" clip-path="url(#bar)"/>
+<circle cx="28" cy="141" r="4" fill="#A88BC4"/><text x="42" y="145" font-size="14">CSS</text><text x="395" y="145" text-anchor="end" font-size="14" fill="#DDD1F4">1.0%</text>
+<rect x="394.43" y="55" width="1.57" height="10" fill="#FFF5F8" clip-path="url(#bar)"/>
+<circle cx="28" cy="167" r="4" fill="#FFF5F8"/><text x="42" y="171" font-size="14">Dockerfile</text><text x="395" y="171" text-anchor="end" font-size="14" fill="#DDD1F4">0.4%</text>
+</g></svg>

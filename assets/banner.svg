@@ -1,46 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title description">
-  <title id="title">Salma ES-SAID</title>
-  <desc id="description">Computer Science &amp; Emerging Technologies. Data Engineering · Business Intelligence · Artificial Intelligence.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 220" width="1024" height="220" role="img" aria-labelledby="name focus">
+  <title id="name">Salma ES-SAID</title>
+  <desc id="focus">Computer Science &amp; Emerging Technologies. Data Engineering · Business Intelligence · Artificial Intelligence.</desc>
   <defs>
-    <linearGradient id="background" x1="0%" y1="85%" x2="100%" y2="10%">
-      <stop stop-color="#F5D5E0"/>
-      <stop offset="48%" stop-color="#FFF5F8"/>
-      <stop offset="100%" stop-color="#DDD1F4"/>
+    <linearGradient id="background">
+      <stop stop-color="#45354F"/>
+      <stop offset="1" stop-color="#34263E"/>
     </linearGradient>
     <linearGradient id="accent">
-      <stop stop-color="#A88BC4"/>
-      <stop offset="100%" stop-color="#DDD1F4"/>
+      <stop stop-color="#F5D5E0"/>
+      <stop offset="1" stop-color="#DDD1F4"/>
     </linearGradient>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="9" cy="9" r="1.3" fill="#A88BC4"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#A88BC4" stroke-opacity=".19"/>
     </pattern>
-    <clipPath id="card">
-      <rect width="1200" height="330" rx="28"/>
-    </clipPath>
+    <clipPath id="frame"><rect width="1024" height="220" rx="18"/></clipPath>
   </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="330" fill="url(#background)"/>
-    <rect x="790" y="28" width="360" height="269" fill="url(#dots)" opacity=".29"/>
-    <path d="M899 40h126l81 79v82l-83 82H897l-80-81v-83Z" fill="#FFF5F8" fill-opacity=".32" stroke="#A88BC4" stroke-opacity=".37" stroke-width="1.5"/>
-    <g fill="none" stroke="#A88BC4" stroke-width="1.6" stroke-linejoin="round">
-      <circle cx="961" cy="165" r="77" opacity=".39"/>
-      <circle cx="961" cy="165" r="52" opacity=".52"/>
-      <path d="M913 145h34l14 20h37l34-34h55m-126 34v42l31 31h97l40-39m-168-34-31 31h-43l-35 35h-40m135-86v-38l22-22h104" opacity=".63"/>
+  <g clip-path="url(#frame)">
+    <rect width="1024" height="220" fill="url(#background)"/>
+    <path d="M705 0h319v220H682l55-55v-66l-32-33z" fill="url(#grid)"/>
+    <path d="M768 34h189l32 32v93l-29 29H785l-34-34V51z" fill="#45354F" fill-opacity=".55" stroke="#A88BC4" stroke-opacity=".57"/>
+    <path d="M780 68h163m-163 38h183m-183 38h183M808 56v113m39-113v113m39-113v113m39-113v113" fill="none" stroke="#A88BC4" stroke-width="1" opacity=".24"/>
+    <path d="M785 145l33-26 32 8 39-43 27 16 42-36" fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#DDD1F4">
+      <circle cx="818" cy="119" r="3"/>
+      <circle cx="850" cy="127" r="3"/>
+      <circle cx="889" cy="84" r="3"/>
+      <circle cx="916" cy="100" r="3"/>
     </g>
-    <g fill="#A88BC4">
-      <circle cx="961" cy="165" r="7"/>
-      <circle cx="913" cy="145" r="4"/>
-      <circle cx="1087" cy="131" r="4"/>
-      <circle cx="1089" cy="238" r="4"/>
-      <circle cx="1073" cy="85" r="4"/>
-      <circle cx="812" cy="231" r="4"/>
-    </g>
-    <rect x="76" y="79" width="68" height="5" rx="2.5" fill="url(#accent)"/>
-    <g fill="#45354F" font-family="'Segoe UI', Arial, sans-serif">
-      <text x="74" y="162" font-weight="700" font-size="75" letter-spacing="-1.8">Salma ES-SAID</text>
-      <text x="77" y="215" font-weight="600" font-size="32">Computer Science &amp; Emerging Technologies</text>
-      <text x="77" y="256" font-size="24">Data Engineering · Business Intelligence · Artificial Intelligence</text>
+    <circle cx="958" cy="64" r="10" fill="none" stroke="#F5D5E0" stroke-opacity=".46"/>
+    <circle cx="958" cy="64" r="4.5" fill="#F5D5E0"/>
+    <path d="M48 45h58" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <text x="45" y="111" font-size="64" font-weight="700" letter-spacing="-1.8" fill="#FFF5F8">Salma ES-SAID</text>
+      <text x="48" y="151" font-size="27" font-weight="600" fill="#DDD1F4">Computer Science &amp; Emerging Technologies</text>
+      <text x="48" y="181" font-size="21" fill="#F5D5E0">Data Engineering · Business Intelligence · Artificial Intelligence</text>
     </g>
   </g>
-  <rect x="1" y="1" width="1198" height="328" rx="27" fill="none" stroke="#A88BC4" stroke-opacity=".35" stroke-width="2"/>
 </svg>

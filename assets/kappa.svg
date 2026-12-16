@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 170" width="450" height="170" role="img" aria-labelledby="title">
+  <title id="title">Kappa streaming pipeline from events to scored results</title>
+  <rect width="450" height="170" rx="15" fill="#45354F"/>
+  <path d="M58 75h333M58 94h333" stroke="#A88BC4" stroke-opacity=".55" stroke-dasharray="4 6"/>
+  <g fill="#45354F" stroke="#A88BC4" stroke-width="1.5">
+    <rect x="24" y="42" width="112" height="79" rx="10"/>
+    <rect x="169" y="42" width="112" height="79" rx="10"/>
+    <rect x="314" y="42" width="112" height="79" rx="10"/>
+  </g>
+  <path d="m46 87 10-14 13 14 12-22 12 20 14-8" fill="none" stroke="#F5D5E0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201 69h47m-39 11h31m-25 11h19" fill="none" stroke="#DDD1F4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M337 89h67m-61-10 14-7 17 7 22-16" fill="none" stroke="#F5D5E0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="650" fill="#FFF5F8">
+    <text x="80" y="109">Events</text><text x="225" y="109">Spark ML</text><text x="370" y="109">Results</text>
+  </g>
+  <path d="m147 79 6 5-6 5m145-10 6 5-6 5" fill="none" stroke="#F5D5E0" stroke-width="2" stroke-linecap="round"/>
+</svg>

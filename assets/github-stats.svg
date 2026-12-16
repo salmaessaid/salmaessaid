@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="194" viewBox="0 0 420 194" role="img" aria-labelledby="title description">
+<title id="title">GitHub Stats</title><desc id="description">7 public repositories and 2 public pull requests.</desc>
+<rect width="420" height="194" rx="16" fill="#45354F"/>
+<g font-family="'Segoe UI', Arial, sans-serif" fill="#FFF5F8">
+<text x="24" y="34" font-size="19" font-weight="700">GitHub Stats</text>
+<rect x="24" y="60" width="176" height="101" rx="9" fill="#51405B" stroke="#A88BC4" stroke-opacity=".35"/>
+<rect x="220" y="60" width="176" height="101" rx="9" fill="#51405B" stroke="#A88BC4" stroke-opacity=".35"/>
+<text x="41" y="111" font-size="34" font-weight="700">7</text>
+<text x="41" y="139" font-size="15" fill="#DDD1F4">Public repositories</text>
+<text x="237" y="111" font-size="34" font-weight="700">2</text>
+<text x="237" y="139" font-size="15" fill="#DDD1F4">Public pull requests</text>
+</g></svg>

@@ -12,7 +12,7 @@ I'm a final-year Computer Engineering and Emerging Technologies student at ENSA 
 | --- | --- |
 | [Kappa Toxic Detection](https://github.com/salmaessaid/kappa-toxic-detection) | Real-time text classification with Kafka, NiFi and Spark ML. Includes event replay, model comparison, and a Streamlit demo backed by Elasticsearch and Kibana. |
 | [HR Management System](https://github.com/Zahra0706/Gestion_RH) | Team project built with Java, Spring Boot, Thymeleaf and MySQL. My work on the manager workspace covered the dashboard, leave management, meetings and evaluations. |
-| SparkLedger | Team project on machine-learning model traceability and integrity verification. The source repository is private. |
+| [SparkLedger](projects/sparkledger.md) | Team project on machine-learning model traceability and integrity verification. The case study explains the approach and credits its contributors. |
 
 ## MLOps labs
 

@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" alt="Salma ES-SAID. Engineering portfolio." width="100%">
+<img src="assets/banner.svg" alt="Salma ES-SAID. Computer Science &amp; Emerging Technologies. Data Engineering · Business Intelligence · Artificial Intelligence." width="100%">
 
-# Salma ES-SAID
+# <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/title-static.svg"><img src="assets/title.gif" alt="Salma ES-SAID" width="270" height="48"></picture>
 
 I'm a final-year Computer Engineering and Emerging Technologies student at ENSA El Jadida, seeking a **2027 final-year internship (PFE)**. My interests span data engineering, business intelligence, AI and machine learning, DevOps and MLOps, software engineering, and the digitalisation of business processes.
 
@@ -28,13 +28,13 @@ Worked on full-stack ERP and CRM development using Express.js, TypeScript, Next.
 
 ## Technologies
 
-![Python](https://img.shields.io/badge/Python-153C73?style=flat-square&logo=python&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-153C73?style=flat-square&logo=apachespark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-153C73?style=flat-square&logo=apachekafka&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-153C73?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-153C73?style=flat-square&logo=docker&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-153C73?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-153C73?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-45354F?style=flat-square&logo=python&logoColor=FFF5F8)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-45354F?style=flat-square&logo=apachespark&logoColor=FFF5F8)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-45354F?style=flat-square&logo=apachekafka&logoColor=FFF5F8)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-45354F?style=flat-square&logo=githubactions&logoColor=FFF5F8)
+![Docker](https://img.shields.io/badge/Docker-45354F?style=flat-square&logo=docker&logoColor=FFF5F8)
+![TypeScript](https://img.shields.io/badge/TypeScript-45354F?style=flat-square&logo=typescript&logoColor=FFF5F8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-45354F?style=flat-square&logo=postgresql&logoColor=FFF5F8)
 
 ## Certifications & Digital Badges
 
